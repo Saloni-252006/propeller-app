@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+const logo = "https://cdn-ikponof.nitrocdn.com/vGqfYAGlOLDkYkJqZhYlYKEsibdbZnkc/assets/images/optimized/rev-f684a87/www.propelleraero.com/wp-content/uploads/2023/05/footer-logo.svg";
 import './App.css';
 
 function App() {
@@ -11,7 +11,7 @@ function App() {
         </p>
         <a
           className="App-link"
-          href="https://reactjs.org"
+          href="https://www.propelleraero.com/dirtmate/"
           target="_blank"
           rel="noopener noreferrer"
         >
